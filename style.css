@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: #060913;
+    overflow: hidden;
+}
+
+/* Glassmorphism Styling */
+.glass {
+    background: rgba(255, 255, 255, 0.02);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* Scrollbar Hiding Utilites */
+.no-scrollbar::-webkit-scrollbar { 
+    display: none; 
+}
+.no-scrollbar { 
+    -ms-overflow-style: none; 
+    scrollbar-width: none; 
+}
+
+/* Custom CSS Weather Animation Keyframes */
+.shiver-effect {
+    animation: shiver 0.4s infinite alternate;
+}
+
+@keyframes shiver {
+    0% { transform: translate(1px, 1px) rotate(0deg); }
+    100% { transform: translate(-1px, -1px) rotate(-0.5deg); }
+}
+
+.glow-fire {
+    text-shadow: 0 0 20px rgba(239, 68, 68, 0.6), 0 0 40px rgba(245, 158, 11, 0.4);
+}
+
+.glow-freezing {
+    text-shadow: 0 0 25px rgba(56, 189, 248, 0.7), 0 0 50px rgba(255, 255, 255, 0.5);
+}
+
+.unit-toggle.active {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.custom-spin-slow {
+    animation: spin 12s linear infinite;
+}
